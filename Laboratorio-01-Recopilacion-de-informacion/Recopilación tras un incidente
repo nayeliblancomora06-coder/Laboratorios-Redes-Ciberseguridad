@@ -10,15 +10,5 @@ Inicialmente empleé el comando sudo su para acceder al modo de usuario raíz; c
 Mediante el comando ps -axu enlisté los procesos actuales que se ejecutan en el sistema y lo agregué al archivo de reporte. Para listar direcciones IP en lugar de intentar determinar nombres de host ejecuté el comando route -n, y para finalizar la recolección de información utilicé el comando date, añadí la fecha y hora y procedí a revisar la información recopilada en el archivo report.txt.
 Para finalizar el reporte, revisé los registros auth.log, btmp y wtmp, los cuales contienen información que podría ser importante para la investigación.
 
-## Evidencias
-
-![Sudo](01-Sudo.png)
-
-![Revisión del reporte](02-Revision del reporte.png)
-
-![auth.log y btmp](03-auth.log y btmp.png)
-
-![wtmp y salida del laboratorio](04-wtmp y salida del laboratorio.png)
-
 Herramientas: Linux (Ubuntu), terminal.
 
